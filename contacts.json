@@ -1,0 +1,20 @@
+[
+  {
+    "id": "05olLMgyVQdWRwgKfg5J6",
+    "name": "Alice Johnson",
+    "email": "alice.johnson@example.com",
+    "phone": "111-11-11"
+  },
+  {
+    "id": "Ae3m1lD9pQwXz7YkBv2T0",
+    "name": "Charlie Brown",
+    "email": "charlie.brown@example.com",
+    "phone": "333-33-33"
+  },
+  {
+    "id": "df837ee9-69d1-4300-9804-5703243115b9",
+    "name": "Mango",
+    "email": "mango@gmail.com",
+    "phone": "322-22-22"
+  }
+]

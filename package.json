@@ -1,0 +1,20 @@
+{
+  "name": "goit-node-cli",
+  "version": "1.0.0",
+  "description": "CLI for managing contacts (GoIT HW Topic 2)",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "node index.js",
+    "list": "node index.js -a list",
+    "get": "node index.js -a get -i 05olLMgyVQdWRwgKfg5J6",
+    "add": "node index.js -a add -n Mango -e mango@gmail.com -p 322-22-22",
+    "remove": "node index.js -a remove -i qdggE76Jtbfd9eWJHrssH"
+  },
+  "dependencies": {
+    "commander": "^12.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
